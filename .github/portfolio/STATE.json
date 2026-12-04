@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-07",
+  "updated": "2026-12-03",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -169,7 +169,7 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P038 safely refreshed SpaceGhostKilla CodeQL to v4.39.3 without changing site or product bytes; use P026 only after privately verifying the seven real P003 decisions and complete one harmless private inbox receipt/reply test before paid care; P015 remains pending before recruiting; P004 still needs its real owner decisions and per-engagement authority; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P005 requires authenticated preview, response, inbox, DNS and rollback evidence; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "next_task": "P063 locked the SpaceGhostKilla live-integrity workflow without changing site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -493,6 +493,16 @@
     "boundaries": "fixed seven same-origin HTTPS resources, bounded redirects/time/bytes/MIME, strict UTF-8 for text, exact active-resource inventory, no ambient credentials/cookies/referrer, no forms/capture/payment/tracker/storage/XHR/held-domain paths, and PDF/ZIP magic plus exact-byte checks",
     "owner_gate": "approve outside-work boundaries, one actual offer with capacity and fee, client terms, a private evidence channel, invoice/payment handling, authenticated commercial staging and one harmless inquiry receipt test before representing the funnel as commercially ready",
     "design_scope": "no website design, copy, pricing, research, downloads, production export, DNS, inquiry, payment, customer data, held domain or unreleased product changed; the research root remains outside P025 because the hosting edge injects Cloudflare Insights"
+  },
+  "spaceghostkilla_live_workflow_contract": {
+    "issue": 191,
+    "native_pull_request": 32,
+    "native_commit": "d8120b78e5bb04918ba9eb28e80420336985ed73",
+    "workflow_sha256": "981a590dc0bf539da76a7d2e0a7584fd0f2a9bb44bd7f032d8d7e9f9aecf230a",
+    "checks": "16 native tests, static-site validation, JavaScript and Python syntax, 21-file educational review stage, separate 22-file production stage, exact PDF/ZIP comparisons and diff checks passed; independent review found no issue; four PR and five trusted-main workflows succeeded",
+    "boundaries": "complete 1813-byte workflow contract covers trusted triggers and paths, read-only permissions, same-ref cancellation, offline/online split, immutable checkout pins, disabled persisted credentials, exact triggering-SHA checkout, job order, time ceilings and commands",
+    "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
+    "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
   },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
