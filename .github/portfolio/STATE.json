@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -169,7 +169,7 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P064 locked the SpaceGhostKilla site-check workflow without changing site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "next_task": "P065 locked the SpaceGhostKilla CodeQL workflow without changing workflow, site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -514,6 +514,16 @@
     "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
     "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
   },
+  "spaceghostkilla_codeql_workflow_contract": {
+    "issue": 195,
+    "native_pull_request": 34,
+    "native_commit": "a60ef3eadb19045a221afa1a585606c3106efe88",
+    "workflow_sha256": "b50269699e8a28d09f8038c76c4461a61f5392524d32ca64e399364dcc8e1994",
+    "checks": "23 native tests, static-site validation, JavaScript and Python syntax, 21-file educational review stage, separate 22-file production stage, exact PDF/ZIP comparisons and diff checks passed; independent review found no blocker, high or medium issue; four PR and five trusted-main workflows succeeded",
+    "boundaries": "complete 812-byte workflow contract covers trusted triggers, read-only default permissions, narrow analysis permissions, timeout, immutable checkout and CodeQL pins, disabled persisted credentials, JavaScript/TypeScript language, security-extended query pack and exact job/step structure",
+    "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
+    "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
+  },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
     "pull_request": 111,
@@ -576,7 +586,8 @@
     "P037": 132,
     "P038": 134,
     "P063": 191,
-    "P064": 193
+    "P064": 193,
+    "P065": 195
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",
