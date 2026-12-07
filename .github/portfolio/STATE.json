@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -169,7 +169,7 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P065 locked the SpaceGhostKilla CodeQL workflow without changing workflow, site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "next_task": "P066 locked the SpaceGhostKilla secret-scan workflow without changing workflow, site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -524,6 +524,16 @@
     "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
     "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
   },
+  "spaceghostkilla_secret_workflow_contract": {
+    "issue": 197,
+    "native_pull_request": 35,
+    "native_commit": "4f45c9be5d996831fcfb95ddaedee25143278acc",
+    "workflow_sha256": "33941aab1bba735710e9667f38df6251c7c40e9d238610149f9685929dc1ca62",
+    "checks": "20 native tests, static-site validation, JavaScript and Python syntax, 21-file educational review stage, separate 22-file production stage, exact PDF/ZIP comparisons and diff checks passed; independent review found no blocker, high or medium issue; three triggered PR and four triggered trusted-main workflows succeeded",
+    "boundaries": "complete 801-byte workflow contract covers trusted triggers, read-only permissions, same-ref cancellation, the bounded job, immutable checkout and Gitleaks pins, full-history checkout, disabled persisted credentials, repository-token use and disabled comments/artifact uploads; site checks must invoke the policy test exactly once",
+    "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
+    "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
+  },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
     "pull_request": 111,
@@ -587,7 +597,8 @@
     "P038": 134,
     "P063": 191,
     "P064": 193,
-    "P065": 195
+    "P065": 195,
+    "P066": 197
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",
