@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -169,7 +169,7 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P066 locked the SpaceGhostKilla secret-scan workflow without changing workflow, site or product bytes; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "next_task": "P067 updated both Birdy CodeQL actions to reviewed v4.39.5 and locked the complete security workflow without changing story, gallery/media or site design; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -207,7 +207,8 @@
     "P035": "Starfield fixed-origin Pages verifier merged in native PR #10 as dffd1c2cfbc06a21b04710ac6b6361167ee0ccc0; trusted-main run 41945507058 deployed and matched all 12 served review files; production export and P011 remain separate",
     "P036": "native PR #9 merged as 501e03cc6c05c90b4ecafccf785d01c141567079 after runs 42134586446 and 42134586471 passed; reviewed P023/P024 boundary restored after measured live drift; central content/inquiry probes and five-file exact-byte verification pass; P003/P015 and private inbox acceptance remain owner work",
     "P037": "native PR #10 merged as edc4981f7dbb8005288926a6fb80f94677af8f34 after boundary run 42134992753 passed; Vite 6.4.5 replaced 6.4.4 in the exact two dependency files; patch and base produced byte-identical five-file artifacts; central and native live checks pass; P003/P015 remain owner work",
-    "P038": "SpaceGhostKilla PR #23 merged as 6cf7ea54597adcf8bda0e565d0a9c36a5d5b7066 after CodeQL, site-check and secret-scan runs passed; exact CodeQL v4.39.3 commit pinned for init/analyze; bot PRs #21/#22 closed; site, research, downloads and product state unchanged"
+    "P038": "SpaceGhostKilla PR #23 merged as 6cf7ea54597adcf8bda0e565d0a9c36a5d5b7066 after CodeQL, site-check and secret-scan runs passed; exact CodeQL v4.39.3 commit pinned for init/analyze; bot PRs #21/#22 closed; site, research, downloads and product state unchanged",
+    "P067": "Birdy PR #30 merged as 2fcefdb67a4546c1eda5ee7099b1b67df7f68625 after both PR and trusted-main workflows passed; exact CodeQL v4.39.5 commit pinned for init/analyze; complete 1282-byte security workflow contract added; bot PRs #28/#29 closed; story, gallery/media, site design and release state unchanged"
   },
   "learning_labs": {
     "issue": 33,
@@ -534,6 +535,16 @@
     "owner_gate": "privately complete all eight P027 global consulting gates and separately authorize every engagement and access scope in writing; keep Field Manual and KubeScan unreleased until their recorded release checks pass",
     "design_scope": "only the offline native test changed; no workflow, site, design, services copy, pricing, research, free download, production export, DNS, inquiry, payment, customer data, scanner, Birdy media, held domain or unreleased product changed"
   },
+  "birdy_codeql_workflow_contract": {
+    "issue": 200,
+    "native_pull_request": 30,
+    "native_commit": "2fcefdb67a4546c1eda5ee7099b1b67df7f68625",
+    "upstream_commit": "915412ff23e8b7659517e607487dbeae018f2934",
+    "workflow_sha256": "5b23850fce8d7c74c3e2e0a32a5f94853e667c2370102cfeade2fe61d9186b40",
+    "checks": "5 native workflow-policy tests, 589-item gallery regression, JavaScript and Python syntax, fresh two-page educational review artifact and exact three-file scope passed; independent review found no blocker; both PR and both trusted-main workflows succeeded",
+    "boundaries": "complete 1282-byte workflow contract covers trusted triggers, least-privilege permissions, two time ceilings, immutable checkout, Gitleaks and CodeQL pins, safe checkouts, Gitleaks output controls, exact JavaScript/TypeScript and Python scope, build mode and ordered five-action inventory; Pages validation invokes the policy exactly once",
+    "design_scope": "only the Birdy security workflow, its new offline policy test and one Pages validation command changed; P009 story, gallery/media and site paths, production source, design, DNS, inquiry/payment, customer data, scanner, held domains and release state were unchanged"
+  },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
     "pull_request": 111,
@@ -598,7 +609,8 @@
     "P063": 191,
     "P064": 193,
     "P065": 195,
-    "P066": 197
+    "P066": 197,
+    "P067": 200
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",
