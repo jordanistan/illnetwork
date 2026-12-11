@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -169,7 +169,7 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P070 locked the complete central domain secret-scan workflow without changing the workflow, scanner, site content/design or production exports; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "next_task": "P071 pinned and locked the complete central dependency-security workflow without changing scanner dependencies, site content/design or production exports; privately complete the eight P027 global consulting gates and grant written authority per engagement before client work; for Pawsfect, privately verify the seven P003 decisions and complete one harmless inbox receipt/reply test before paid care; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -211,7 +211,8 @@
     "P067": "Birdy PR #30 merged as 2fcefdb67a4546c1eda5ee7099b1b67df7f68625 after both PR and trusted-main workflows passed; exact CodeQL v4.39.5 commit pinned for init/analyze; complete 1282-byte security workflow contract added; bot PRs #28/#29 closed; story, gallery/media, site design and release state unchanged",
     "P068": "Birdy PR #31 merged as 6a67ff95d37b7af93963bd4a43d0cc409e97bf87 after both PR and trusted-main workflows passed; complete 1335-byte Pages workflow contract added to the existing policy test; workflow, story, gallery/media, site design and release state unchanged",
     "P069": "Central PR #205 merged as e85ed52fcff194e2c6ffb9d910e3840a3a0e7eba after all four PR and all four trusted-main workflows passed; complete 2435-byte central Pages workflow contract added; workflow, all 14 site sources/designs, production exports, DNS and active P009/P013 state unchanged",
-    "P070": "Central PR #208 merged as 7f13df2616ed17d3c3007fc809c6945e2424abaa after all four PR and all four trusted-main workflows passed; complete 848-byte central secret-scan workflow contract added; workflow, scanner, all 14 site sources/designs, production exports, DNS and active P009/P013 state unchanged"
+    "P070": "Central PR #208 merged as 7f13df2616ed17d3c3007fc809c6945e2424abaa after all four PR and all four trusted-main workflows passed; complete 848-byte central secret-scan workflow contract added; workflow, scanner, all 14 site sources/designs, production exports, DNS and active P009/P013 state unchanged",
+    "P071": "Central PR #211 merged as a35c7b67b0ca146000c47540d5f80533a6ecddac after all four PR and all four trusted-main workflows passed; all seven dependency-security Actions pinned, three jobs bounded and complete 2454-byte contract added; scanner dependencies, all 14 site sources/designs, production exports, DNS and active P009/P013 state unchanged"
   },
   "learning_labs": {
     "issue": 33,
@@ -575,6 +576,15 @@
     "boundaries": "complete 848-byte workflow contract covers trusted pull-request, main-push, manual and Tuesday schedule triggers, identical path filters, read-only permissions, one bounded secrets job, immutable checkout/Gitleaks actions, full-history checkout, disabled persisted credentials, repository-token use and disabled Gitleaks comments/artifact uploads",
     "design_scope": "only the new offline workflow-policy test and coordination ledger changed; no workflow, scanner code/dependency, generator, site content/design, production export, DNS, inquiry/payment, customer data, Birdy media, SpaceGhostKilla research/download, held domain or unreleased product state changed"
   },
+  "dependency_security_workflow_contract": {
+    "issue": 210,
+    "pull_request": 211,
+    "commit": "a35c7b67b0ca146000c47540d5f80533a6ecddac",
+    "workflow_sha256": "801d61e6ac4f87095f83075845d0eeffa12eaa9a1476cfd2db916cd3f906c4ac",
+    "checks": "5 focused workflow-policy tests and 221 total portfolio tests passed; JavaScript and Python syntax, fresh 37-page educational review, all 14 separate production exports, live claim audit and diff checks passed; independent read-only review found no blocker/high/medium issue; all four PR and all four trusted-main workflows succeeded",
+    "boundaries": "complete 2454-byte workflow contract covers trusted pull-request, main-push, manual and Monday schedule triggers, read-only defaults, narrow pull-request comment permission, same-ref cancellation, three bounded jobs, seven immutable Action invocations, disabled checkout credentials, exact scanner requirement inputs, moderate dependency-review threshold, OSV audit and high/critical Trivy failure behavior",
+    "design_scope": "only the dependency-security workflow, its new offline policy test and coordination ledger changed; no scanner source/dependency, generator, site content/design, production export content, DNS, inquiry/payment, customer data, Birdy media, SpaceGhostKilla research/download, held domain or unreleased product state changed"
+  },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
     "pull_request": 111,
@@ -643,7 +653,8 @@
     "P067": 200,
     "P068": 202,
     "P069": 204,
-    "P070": 207
+    "P070": 207,
+    "P071": 210
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",
