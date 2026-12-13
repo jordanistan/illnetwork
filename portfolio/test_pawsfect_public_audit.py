@@ -5,6 +5,7 @@ from email.message import Message
 import io
 import json
 from pathlib import Path
+import re
 import tempfile
 import unittest
 from urllib.request import Request
@@ -32,6 +33,132 @@ from portfolio.pawsfect_public_audit import (
 
 MODULE_PATH = "/assets/index-Test_123.js"
 MODULE_URL = f"https://pawsfectwalks.com{MODULE_PATH}"
+CHECKOUT_SHA = "3d3c42e5aac5ba805825da76410c181273ba90b1"
+ROOT = Path(__file__).resolve().parents[1]
+WORKFLOW = ROOT / ".github/workflows/pawsfect-public-audit.yml"
+EXPECTED_WORKFLOW = """name: Pawsfect public boundary audit
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'portfolio/pawsfect_public_audit.py'
+      - 'portfolio/test_pawsfect_public_audit.py'
+      - '.github/portfolio/pawsfect-public/**'
+      - '.github/portfolio/pawsfect-recruiting/P015_RECRUITING_EVIDENCE_TEMPLATE.json'
+      - '.github/portfolio/STATE.json'
+      - '.github/workflows/pawsfect-public-audit.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'portfolio/pawsfect_public_audit.py'
+      - 'portfolio/test_pawsfect_public_audit.py'
+      - '.github/portfolio/pawsfect-public/**'
+      - '.github/portfolio/pawsfect-recruiting/P015_RECRUITING_EVIDENCE_TEMPLATE.json'
+      - '.github/portfolio/STATE.json'
+      - '.github/workflows/pawsfect-public-audit.yml'
+  schedule:
+    - cron: '41 14 * * 4'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pawsfect-public-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out without persisted credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Run offline boundary tests
+        run: python3 -m unittest portfolio.test_pawsfect_public_audit -v
+
+  live:
+    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out without persisted credentials
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - name: Audit the fixed public root and module
+        run: python3 portfolio/pawsfect_public_audit.py
+"""
+
+
+class WorkflowContractTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.workflow = WORKFLOW.read_text()
+
+    def test_complete_workflow_contract_is_exact(self) -> None:
+        self.assertEqual(WORKFLOW.read_bytes(), EXPECTED_WORKFLOW.encode("utf-8"))
+
+    def test_triggers_paths_permissions_and_concurrency_are_exact(self) -> None:
+        self.assertIn("pull_request:\n    branches: [main]", self.workflow)
+        self.assertIn("push:\n    branches: [main]", self.workflow)
+        self.assertIn("schedule:\n    - cron: '41 14 * * 4'", self.workflow)
+        self.assertIn("workflow_dispatch:", self.workflow)
+        path_block = """    paths:
+      - 'portfolio/pawsfect_public_audit.py'
+      - 'portfolio/test_pawsfect_public_audit.py'
+      - '.github/portfolio/pawsfect-public/**'
+      - '.github/portfolio/pawsfect-recruiting/P015_RECRUITING_EVIDENCE_TEMPLATE.json'
+      - '.github/portfolio/STATE.json'
+      - '.github/workflows/pawsfect-public-audit.yml'"""
+        self.assertEqual(self.workflow.count(path_block), 2)
+        self.assertEqual(self.workflow.count("permissions:\n  contents: read"), 1)
+        self.assertIn("group: pawsfect-public-audit-${{ github.ref }}", self.workflow)
+        self.assertIn("cancel-in-progress: true", self.workflow)
+        self.assertNotIn("pull_request_target", self.workflow)
+        self.assertNotIn("secrets.", self.workflow)
+        self.assertNotIn("write", self.workflow)
+
+    def test_offline_and_live_jobs_are_bounded_and_ordered(self) -> None:
+        self.assertEqual(self.workflow.count("\n  validate:\n"), 1)
+        self.assertEqual(self.workflow.count("\n  live:\n"), 1)
+        self.assertLess(self.workflow.index("\n  validate:\n"), self.workflow.index("\n  live:\n"))
+        self.assertEqual(self.workflow.count("runs-on: ubuntu-latest"), 2)
+        self.assertEqual(self.workflow.count("timeout-minutes: 10"), 2)
+        self.assertEqual(self.workflow.count("persist-credentials: false"), 2)
+        self.assertIn("needs: validate", self.workflow)
+        self.assertEqual(
+            self.workflow.count(
+                "run: python3 -m unittest portfolio.test_pawsfect_public_audit -v"
+            ),
+            1,
+        )
+
+    def test_live_audit_is_guarded_and_bound_to_triggering_sha(self) -> None:
+        live = self.workflow.split("\n  live:\n", 1)[1]
+        self.assertIn(
+            "if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'",
+            live,
+        )
+        self.assertEqual(live.count("ref: ${{ github.sha }}"), 1)
+        self.assertEqual(
+            live.count("run: python3 portfolio/pawsfect_public_audit.py"), 1
+        )
+
+    def test_actions_use_only_the_reviewed_immutable_pin(self) -> None:
+        actions = re.findall(r"(?m)^\s*-?\s*uses:\s*([^\s#]+)", self.workflow)
+        self.assertEqual(
+            actions,
+            [f"actions/checkout@{CHECKOUT_SHA}", f"actions/checkout@{CHECKOUT_SHA}"],
+        )
+        for action in actions:
+            with self.subTest(action=action):
+                self.assertRegex(action, r"^[^@\s]+@[0-9a-f]{40}$")
 
 
 def valid_root(extra: str = "", body_extra: str = "") -> bytes:
