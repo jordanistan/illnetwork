@@ -4,11 +4,53 @@ import importlib.util
 import json
 import os
 from pathlib import Path
+import re
 import tempfile
 import unittest
 
 
 ROOT = Path(__file__).resolve().parent
+WORKFLOW = ROOT.parent / ".github" / "workflows" / "pawsfect-recruiting.yml"
+CHECKOUT_SHA = "3d3c42e5aac5ba805825da76410c181273ba90b1"
+EXPECTED_WORKFLOW = f"""name: Pawsfect recruiting gate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/portfolio/pawsfect-recruiting/**'
+      - '.github/workflows/pawsfect-recruiting.yml'
+      - 'portfolio/pawsfect_recruiting.py'
+      - 'portfolio/test_pawsfect_recruiting.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/portfolio/pawsfect-recruiting/**'
+      - '.github/workflows/pawsfect-recruiting.yml'
+      - 'portfolio/pawsfect_recruiting.py'
+      - 'portfolio/test_pawsfect_recruiting.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pawsfect-recruiting-${{{{ github.ref }}}}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@{CHECKOUT_SHA} # v7
+        with:
+          persist-credentials: false
+      - name: Test recruiting boundaries
+        run: python3 -m unittest portfolio.test_pawsfect_recruiting -v
+      - name: Validate sources and pending evidence
+        run: |
+          python3 portfolio/pawsfect_recruiting.py sources
+          python3 portfolio/pawsfect_recruiting.py evidence
+"""
 SPEC = importlib.util.spec_from_file_location("pawsfect_recruiting", ROOT / "pawsfect_recruiting.py")
 RECRUITING = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(RECRUITING)
@@ -204,6 +246,66 @@ class PawsfectRecruitingTests(unittest.TestCase):
             "owner_approval_date": "2026-10-14",
         })
         self.assert_rejected(value)
+
+
+class WorkflowContractTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.raw = WORKFLOW.read_bytes()
+        cls.text = cls.raw.decode("utf-8")
+
+    def test_workflow_is_exact_reviewed_bytes(self):
+        self.assertEqual(EXPECTED_WORKFLOW.encode("utf-8"), self.raw)
+
+    def test_workflow_has_only_trusted_bounded_triggers_and_paths(self):
+        self.assertNotIn("pull_request_target:", self.text)
+        self.assertNotIn("schedule:", self.text)
+        self.assertEqual(1, self.text.count("  pull_request:\n"))
+        self.assertEqual(1, self.text.count("  push:\n"))
+        self.assertEqual(1, self.text.count("  workflow_dispatch:\n"))
+        path_block = """    paths:
+      - '.github/portfolio/pawsfect-recruiting/**'
+      - '.github/workflows/pawsfect-recruiting.yml'
+      - 'portfolio/pawsfect_recruiting.py'
+      - 'portfolio/test_pawsfect_recruiting.py'
+"""
+        self.assertEqual(2, self.text.count(path_block))
+        self.assertEqual(2, self.text.count("    branches: [main]\n"))
+
+    def test_workflow_is_read_only_and_non_cancelling(self):
+        self.assertEqual(1, self.text.count("permissions:\n  contents: read\n"))
+        self.assertNotRegex(self.text, r"(?m)^\s+[A-Za-z-]+:\s*write\s*$")
+        self.assertNotIn("secrets.", self.text)
+        self.assertEqual(
+            1,
+            self.text.count(
+                "concurrency:\n"
+                "  group: pawsfect-recruiting-${{ github.ref }}\n"
+                "  cancel-in-progress: false\n"
+            ),
+        )
+
+    def test_workflow_has_one_bounded_offline_job_and_exact_commands(self):
+        self.assertEqual(1, self.text.count("jobs:\n  validate:\n"))
+        self.assertEqual(1, self.text.count("    runs-on: ubuntu-latest\n"))
+        self.assertEqual(1, self.text.count("    timeout-minutes: 5\n"))
+        self.assertEqual(1, self.text.count("      PYTHONDONTWRITEBYTECODE: '1'\n"))
+        self.assertEqual(1, self.text.count("          persist-credentials: false\n"))
+        commands = re.findall(r"(?m)^\s+(?:run: )?(python3 .+)$", self.text)
+        self.assertEqual(
+            [
+                "python3 -m unittest portfolio.test_pawsfect_recruiting -v",
+                "python3 portfolio/pawsfect_recruiting.py sources",
+                "python3 portfolio/pawsfect_recruiting.py evidence",
+            ],
+            commands,
+        )
+        self.assertEqual(1, self.text.count("        run: |\n"))
+
+    def test_workflow_uses_only_immutable_checkout(self):
+        actions = re.findall(r"(?m)^\s*- uses: ([^\s#]+)", self.text)
+        self.assertEqual([f"actions/checkout@{CHECKOUT_SHA}"], actions)
+        self.assertRegex(CHECKOUT_SHA, r"\A[0-9a-f]{40}\Z")
 
 
 if __name__ == "__main__":
