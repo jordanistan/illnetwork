@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -22,7 +22,7 @@
     "commercial_hosting_preflight_tests": "23 passed; exact two-target/file allowlists, strict inquiry links and headers, held-domain decoding across deployable text, distinct root-only preview hosts and non-future evidence",
     "starfield_release_tests": "15 passed; fixed public notes, sensitive-data rejection, ordered dependencies and chronology, exact reviewer roles, pending-by-default approval and owner-attestation boundaries",
     "health_review_tests": "20 passed; four fresh artifact-tree digests, strict JSON and fixed inventory, licensed-reviewer and owner separation, chronology, stale-review and sensitive-data rejection",
-    "pawsfect_recruiting_tests": "16 passed; frozen packet binding, ordered reviewer roles and chronology, strict JSON/file safety, PII/secret/held-domain rejection and explicit no-hire/no-dispatch/no-paid-launch boundaries",
+    "pawsfect_recruiting_tests": "21 passed; frozen packet binding, ordered reviewer roles and chronology, strict JSON/file safety, PII/secret/held-domain rejection, explicit no-hire/no-dispatch/no-paid-launch boundaries and complete 1199-byte workflow contract",
     "pawsfect_rehearsal_tests": "18 passed; frozen 11-scenario source, every reviewed variant, exact-byte/canonical/report hash chain, deterministic artifacts, strict schemas, PII/held-domain screening, traversal/symlink/overwrite rejection and permanent non-authorization boundaries",
     "claim_audit_tests": "13 passed; strict ASCII task and SHA schema, exact remote-ref matching, global command suppression on any inconsistency, active/owner-blocked protection and exact compare-and-swap release output",
     "professional_alpine_checks": "Dockerfile exact runtime digest/no-cache assertions passed; native 40-page and central 37-page review artifacts passed with zero errors; JavaScript syntax and diff checks passed; no container build claimed",
@@ -169,8 +169,8 @@
   },
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
-  "next_task": "P074 locked the complete central Pawsfect operating-gate workflow without changing the workflow, evidence template or P003/P015 authority; privately complete the seven P003 operating decisions and one harmless inbox receipt/reply test before paid care; privately complete the eight P027 global consulting gates and written authority per engagement; P015 remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
-  "release_ready_count": 69,
+  "next_task": "P075 locked the complete central Pawsfect recruiting-gate workflow without changing the workflow, evidence template or P003/P015 authority; privately complete the seven P003 operating decisions and one harmless inbox receipt/reply test before paid care; privately complete the eight P027 global consulting gates and written authority per engagement; P015 evidence remains pending before recruiting; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
+  "release_ready_count": 70,
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -216,7 +216,8 @@
     "P071": "Central PR #211 merged as a35c7b67b0ca146000c47540d5f80533a6ecddac after all four PR and all four trusted-main workflows passed; all seven dependency-security Actions pinned, three jobs bounded and complete 2454-byte contract added; scanner dependencies, all 14 site sources/designs, production exports, DNS and active P009/P013 state unchanged",
     "P072": "Central PR #214 merged as 7715c47368681eb18defdb6d279c95ac2a7cba14 after all five PR and all five trusted-main workflows passed; complete 1715-byte Pawsfect inquiry-audit workflow contract added; workflow, site, recipient, verifier, launch state, production exports, DNS and active P009/P013 state unchanged",
     "P073": "Central PR #217 merged as 64b9fa82da99c4c1041ddc2a6e5bf3498afce15f after all five PR and all five trusted-main workflows passed; complete 1867-byte Pawsfect public-boundary workflow contract added; workflow, site, verifier, launch/recruiting state, production exports, DNS and active P009/P013 state unchanged",
-    "P074": "Central PR #220 merged as 7b7b94181b1da037ad36e9fe47b3750d70f6b661 after all five PR and all five trusted-main workflows passed; complete 1097-byte Pawsfect operating-gate workflow contract added; workflow, evidence template, P003/P015 authority, production exports, DNS and active P009/P013 state unchanged"
+    "P074": "Central PR #220 merged as 7b7b94181b1da037ad36e9fe47b3750d70f6b661 after all five PR and all five trusted-main workflows passed; complete 1097-byte Pawsfect operating-gate workflow contract added; workflow, evidence template, P003/P015 authority, production exports, DNS and active P009/P013 state unchanged",
+    "P075": "Central PR #225 merged as 5054b4af08a1d4ab52f35c8d17d79cb983166f77 after all five PR and all five trusted-main workflows passed; complete 1199-byte Pawsfect recruiting-gate workflow contract added; workflow, sources/template, P003/P015 authority, production exports, DNS and active P009/P013 state unchanged"
   },
   "learning_labs": {
     "issue": 33,
@@ -616,6 +617,15 @@
     "boundaries": "complete 1097-byte workflow contract covers trusted pull-request, main-push and manual triggers, identical four-path filters, read-only permissions, same-ref non-cancelling concurrency, one bounded offline job, bytecode suppression, immutable checkout, disabled persisted credentials and exact ordered commands",
     "design_scope": "only the new offline workflow-policy test and coordination ledger changed; no workflow, Pawsfect evidence template, site/design, verifier, recipient, P003/P015 authority, production export, DNS, customer data, scanner, held domain or unreleased product state changed"
   },
+  "pawsfect_recruiting_workflow_contract": {
+    "issue": 224,
+    "pull_request": 225,
+    "commit": "5054b4af08a1d4ab52f35c8d17d79cb983166f77",
+    "workflow_sha256": "b6493cd286752cac8adfa1481aa5024265357dbafd4d5078ffe6f5875fbb89bf",
+    "checks": "21 focused Pawsfect recruiting tests and 240 total portfolio tests passed; JavaScript and Python syntax, fresh 37-page educational review, all 14 separate production exports, live claim audit and diff checks passed; independent read-only review found no finding; all five PR and all five trusted-main workflows succeeded",
+    "boundaries": "complete 1199-byte workflow contract covers trusted pull-request, main-push and manual triggers, identical four-path filters, read-only permissions, same-ref non-cancelling concurrency, one bounded offline job, bytecode suppression, immutable checkout, disabled persisted credentials and exact ordered source/evidence validation commands",
+    "design_scope": "only the new offline workflow-policy test and coordination ledger changed; no workflow, Pawsfect recruiting sources/template, site/design, verifier, recipient, P003/P015 evidence or authority, production export, DNS, candidate/customer data, scanner, held domain or unreleased product state changed"
+  },
   "spaceghostkilla_consulting_gate": {
     "issue": 110,
     "pull_request": 111,
@@ -635,7 +645,7 @@
     "status": "fail-closed read-only claim auditor merged; P018 is release-ready at its exact acquired SHA",
     "checks": "13 focused tests and 144 portfolio tests passed locally; 37-page educational preview and all 14 isolated production exports passed; PR workflow runs 39176519367, 39176519306, 39176519213 and 39176519295 succeeded",
     "boundaries": "strict ASCII task and full-SHA schema, exact current-ref matching, no network mutation, no command on any audit inconsistency, active and owner-blocked claims protected, exact force-with-lease commands only for reviewed release-ready entries",
-    "release_ready_count": 35,
+    "release_ready_count": 70,
     "retained_claims": ["P001", "P009", "P013", "P021"],
     "design_scope": "no claim ref was deleted or moved; no website content or appearance, scanner code/dependency, media, research/download, Pages audience, production export, DNS, inquiry, payment, customer/worker data, held domain or unreleased product changed"
   },
@@ -688,7 +698,8 @@
     "P071": 210,
     "P072": 213,
     "P073": 216,
-    "P074": 219
+    "P074": 219,
+    "P075": 224
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",
