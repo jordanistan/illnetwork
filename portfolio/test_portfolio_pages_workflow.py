@@ -7,7 +7,7 @@ import unittest
 
 
 CHECKOUT_SHA = "3d3c42e5aac5ba805825da76410c181273ba90b1"
-UPLOAD_PAGES_SHA = "fc324d3547104276b827a68afc52ff2a11cc49c9"
+UPLOAD_PAGES_SHA = "184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES_SHA = "368f82528645a54fb793d4d04e342629a3f51346"
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github/workflows/portfolio-pages.yml"
@@ -55,7 +55,7 @@ jobs:
               subprocess.run(['python3','portfolio/check.py',output,'--domain',site['domain']],check=True)
           PY
       - name: Upload only the review artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _portfolio-preview
   deploy:

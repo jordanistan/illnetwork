@@ -546,3 +546,11 @@ Only `.github/workflows/codeql.yml` and `scripts/test_codeql_workflow.py` change
 All 20 native security and offline live-review tests, JavaScript syntax, a fresh 40-page/214-file educational review and exact two-file scope passed. Independent read-only review found no issue. Both PR runs passed: [domain security](https://github.com/jordanistan/iamjordanrobison/actions/runs/50931551841) and [Pages review](https://github.com/jordanistan/iamjordanrobison/actions/runs/50931551778). Trusted-main [domain security](https://github.com/jordanistan/iamjordanrobison/actions/runs/50931679037) and [Pages validation/deployment](https://github.com/jordanistan/iamjordanrobison/actions/runs/50931679047) also succeeded.
 
 Only `.github/workflows/review-pages.yml` and `scripts/test_security_workflow.py` changed. No site HTML/CSS/JavaScript, résumé/PDF, image, live verifier, production export, DNS, inquiry/payment path, customer data, scanner, Birdy media, SpaceGhostKilla research/download, held domain, active P009/P013 work or unreleased product state changed. P021 remains owner-blocked on the observed Cloudflare-injected live-root scripts; no customer or revenue is claimed.
+
+## P083 central Pages artifact uploader v5.0.1 consolidation — December 22, 2026
+
+The active 14-domain Pages workflow now pins the exact official lightweight `actions/upload-pages-artifact` v5.0.1 tag commit `184611a949513b20f61dfa428290541c8711cfdf`; its complete byte-for-byte workflow fixture changed in the same scoped update. Incomplete bot PR #239 is superseded by this reviewed consolidation.
+
+All 240 portfolio tests, JavaScript syntax, a fresh 37-page educational-review catalog, all 14 isolated production exports, Python compilation, the live claim audit and exact seven-file scope passed. Independent read-only review found no issue.
+
+Only `.github/workflows/portfolio-pages.yml`, `portfolio/test_portfolio_pages_workflow.py` and the P083 coordination ledger changed. No generator, site content/design, production export content, DNS, inquiry/payment path, customer data, scanner code/dependency, Birdy media, SpaceGhostKilla research/download, held domain, active P009/P013 work or unreleased product state changed. P001/P021 remain owner-blocked; no commercial deployment, customer or revenue is claimed.
