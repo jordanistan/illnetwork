@@ -554,3 +554,9 @@ The active 14-domain Pages workflow now pins the exact official lightweight `act
 All 240 portfolio tests, JavaScript syntax, a fresh 37-page educational-review catalog, all 14 isolated production exports, Python compilation, the live claim audit and exact seven-file scope passed. Independent read-only review found no issue.
 
 Only `.github/workflows/portfolio-pages.yml`, `portfolio/test_portfolio_pages_workflow.py` and the P083 coordination ledger changed. No generator, site content/design, production export content, DNS, inquiry/payment path, customer data, scanner code/dependency, Birdy media, SpaceGhostKilla research/download, held domain, active P009/P013 work or unreleased product state changed. P001/P021 remain owner-blocked; no commercial deployment, customer or revenue is claimed.
+
+## P084 Birdy Pages workflow — December 23, 2026
+
+[Birdy PR #36](https://github.com/jordanistan/iambirdy/pull/36) merged at `24ff704523c2400500ceeceef9b4d6090669e8ad`. The uploader is pinned to the official v5.0.1 commit `184611a949513b20f61dfa428290541c8711cfdf`; the exact workflow contract was updated together with the pin. Both [Pages](https://github.com/jordanistan/iambirdy/actions/runs/51472422099) and [security](https://github.com/jordanistan/iambirdy/actions/runs/51472422085) PR workflows passed. Post-merge run evidence is tracked on [issue #245](https://github.com/jordanistan/illnetwork/issues/245).
+
+Seven native policy tests, JavaScript syntax, the 589-item/59-caption gallery regression and a two-page artifact check passed; all 1,204 staged files matched the base byte-for-byte. Independent review confirmed unchanged PR and deployment permissions. Central 240 tests, the 37-page review and all 14 isolated production exports passed locally. No browser or live-byte verification was performed for this patch. P009/P013 and all site, fundraiser, DNS, scanner, download and production-launch state are unchanged. See [handoff](checkpoints/P084.md).
