@@ -86,6 +86,7 @@ These are tasks and goals, not earned revenue or promised outcomes. Work on one 
 | P082 | P1 | Consolidate professional Pages artifact uploader v5.0.1 ([#241](https://github.com/jordanistan/illnetwork/issues/241)) | Exact official v5.0.1 commit and complete raw Pages workflow fixture agree; 40-page review and native workflows pass; site, résumé, live verifier and deploy boundaries unchanged | Security/integration |
 | P083 | P1 | Consolidate central 14-domain Pages artifact uploader v5.0.1 ([#243](https://github.com/jordanistan/illnetwork/issues/243)) | Exact official v5.0.1 commit and complete raw central Pages workflow fixture agree; 37-page educational catalog, all 14 isolated production exports and workflows pass; designs and production state unchanged | Security/integration |
 | P084 | P1 | Consolidate Birdy Pages artifact uploader v5.0.1 ([#245](https://github.com/jordanistan/illnetwork/issues/245)) | Exact pin and complete workflow fixture agree; native PR checks pass; unchanged 1,204-file artifact and P009 scope | Security/integration |
+| P085 | P0 | Document the Pawsfect owner-only inbox acceptance test ([#247](https://github.com/jordanistan/illnetwork/issues/247)) | Fresh public audit and repeatable private receipt/reply procedure; no delivery or launch claim | Operations/QA |
 
 Near-term success is a verified inquiry path and a first paid customer. Do not substitute page count or commits for sales. Do not auto-send outreach; Jordan must authorize recipient-directed actions explicitly.
 
