@@ -31,6 +31,8 @@ Add each custom domain through Cloudflare's project UI and follow the exact DNS 
 
 ## Owner inputs before accepting money
 
+Run the [Pawsfect owner-only inbox acceptance procedure](pawsfect-inquiry/P024_HANDOFF.md#owner-only-inbox-acceptance) before enabling paid care. A green public inquiry audit is a prerequisite, not proof of delivery.
+
 - Pawsfect Walks: verify insurance including care/custody/control coverage, approved service area and availability, intake/meet-and-greet process, handling/transport policy, signed service agreement, cancellation/refund terms, and payment method. Record only public-safe status through `.github/portfolio/pawsfect-launch/`; the validator cannot prove the private evidence or authorize launch. Do not represent coverage as active until verified. No door codes in GitHub or initial email.
 - SpaceGhostKilla: record only sanitized global progress through `.github/portfolio/spaceghostkilla-consulting/` after privately confirming outside-work boundaries, account protections, one real offer/capacity, quote process, reviewed commercial-terms framework, evidence channel, invoice/payment process and commercial hosting/inquiry receipt. Separately verify client authority, asset control, written activities/window, third-party permissions and stop/revocation path for every engagement. No accreditation claims. Leave Field Manual, KubeScan and every other paid product unreleased until their separate criteria pass.
 - Digital products: verified merchant account, catalog, product files/rights, refund/delivery terms, and a real checkout test. No placeholder purchase button or static order confirmation.
