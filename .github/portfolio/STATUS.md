@@ -564,3 +564,9 @@ Seven native policy tests, JavaScript syntax, the 589-item/59-caption gallery re
 ## P085 Pawsfect inbox acceptance — December 24, 2026
 
 The bounded public inquiry audit passed on December 24 (root 1,039 bytes, module 173,376 bytes, SHA-256 `ccf7f50dbcc690e8da20170669b7ef199e81fe240c81729e36623f41fb5c6e7e`). The [owner-only procedure](pawsfect-inquiry/P024_HANDOFF.md#owner-only-inbox-acceptance) now specifies separate controlled mailboxes, both legs of delivery, failure criteria and a sanitized status record. No mail was sent, no inbox was accessed, and private acceptance and all operating/recruiting/launch gates remain pending. No site, DNS, scanner, research, downloads or release changes. See [issue #247](https://github.com/jordanistan/illnetwork/issues/247) for CI and claim handoff.
+
+## P086 SpaceGhostKilla Pages artifact uploader — December 25, 2026
+
+[Native PR #38](https://github.com/jordanistan/spaceghostkilla/pull/38) merged at `8685a74331d92f3d68b20cd5c6f720353fdd61b9`. The official v5.0.1 uploader commit is pinned in the workflow and its exact fixture. Native PR Actions passed (51873018609, 51873018617, 51873018634). The 20 native tests and byte comparisons of the 21-file educational review and 22-file production stage passed. Central 240 tests, 37-page preview and 14 separate export validations passed locally. No production deployment, browser or live-byte verification is claimed in this checkpoint. Post-merge evidence and exact claim-release instructions are tracked in [issue #249](https://github.com/jordanistan/illnetwork/issues/249).
+
+No site content, research, downloads, DNS, scanner, P009/P013 claims or Field Manual/KubeScan release state changed. P027 private global gates and written per-engagement scope remain required.
