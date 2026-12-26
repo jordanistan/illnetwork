@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "coordinator_repository": "jordanistan/illnetwork",
   "source": "portfolio/",
   "domain_count": 14,
@@ -178,7 +178,7 @@
   "commercial_deployments": "not configured",
   "native_secret_scanning_and_push_protection": "unverified",
   "next_task": "P085 documented the owner-only Pawsfect receipt/reply procedure after the public inquiry audit passed; privately complete the seven P003 operating decisions and controlled inbox test before paid care; P015 evidence remains pending before recruiting; privately complete the eight P027 global consulting gates and written authority per engagement; P001 and P021 need owner Pages/Cloudflare review and passing manual strict runs; P011 release evidence remains pending; P009 and P013 remain actively claimed; preserve every native site's established design and unreleased product state",
-  "release_ready_count": 80,
+  "release_ready_count": 81,
   "tasks": {
     "P001": "verifier complete in PR #67; mirror HTTPS 200 with all 14 links but strict check fails on injected Cloudflare Rocket Loader/Insights; central endpoints return 403; owner/admin review and passing manual live run required",
     "P002": "complete in PR #35; merge 2bdb15e37746fbfa29ffc717187c5827da9b3673; lease released",
@@ -235,7 +235,8 @@
     "P082": "Professional PR #75 merged as c7c5fc9c7a3841408e1b21c6e08ee70a64ed5c39 after both PR and both trusted-main workflows passed; exact official upload-pages-artifact v5.0.1 commit pinned and complete Pages workflow fixture retained; bot PR #74 closed; site, résumé, live verifier, deploy boundaries and active P009/P013 work unchanged",
     "P083": "Central 14-domain Pages workflow pins exact official upload-pages-artifact v5.0.1 commit and retains the complete fail-closed workflow fixture; 37-page educational catalog, all 14 isolated production exports, designs, production state and active P009/P013 work unchanged",
     "P084": "Birdy PR #36 merged as 24ff704523c2400500ceeceef9b4d6090669e8ad; Pages artifact uploader v5.0.1 pinned at 184611a949513b20f61dfa428290541c8711cfdf; all 1204 staged files unchanged; PR runs 51472422099 and 51472422085 passed. Post-merge run evidence is tracked on issue #245.",
-    "P085": "Owner-only inbox acceptance procedure documented; December 24 bounded public inquiry audit passed; private receipt/reply, operating decisions and launch authority remain pending. Evidence and claim handoff on issue #247."
+    "P085": "Owner-only inbox acceptance procedure documented; December 24 bounded public inquiry audit passed; private receipt/reply, operating decisions and launch authority remain pending. Evidence and claim handoff on issue #247.",
+    "P086": "SpaceGhostKilla PR #38 merged at 8685a74331d92f3d68b20cd5c6f720353fdd61b9; exact v5.0.1 uploader and fixture updated, both staged artifacts byte-identical. Delivery evidence and claim handoff on issue #249."
   },
   "learning_labs": {
     "issue": 33,
@@ -755,7 +756,7 @@
     "status": "fail-closed read-only claim auditor merged; P018 is release-ready at its exact acquired SHA",
     "checks": "13 focused tests and 144 portfolio tests passed locally; 37-page educational preview and all 14 isolated production exports passed; PR workflow runs 39176519367, 39176519306, 39176519213 and 39176519295 succeeded",
     "boundaries": "strict ASCII task and full-SHA schema, exact current-ref matching, no network mutation, no command on any audit inconsistency, active and owner-blocked claims protected, exact force-with-lease commands only for reviewed release-ready entries",
-    "release_ready_count": 80,
+    "release_ready_count": 81,
     "retained_claims": ["P001", "P009", "P013", "P021"],
     "design_scope": "no claim ref was deleted or moved; no website content or appearance, scanner code/dependency, media, research/download, Pages audience, production export, DNS, inquiry, payment, customer/worker data, held domain or unreleased product changed"
   },
@@ -819,7 +820,8 @@
     "P082": 241,
     "P083": 243,
     "P084": 245,
-    "P085": 247
+    "P085": 247,
+    "P086": 249
   },
   "pawsfect_walks": {
     "native_repository": "jordanistan/PawfectWalks",

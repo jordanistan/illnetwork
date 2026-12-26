@@ -86,6 +86,7 @@
     {"task": "P082", "status": "release_ready", "expected_sha": "7a73a81a188e2e0132a4575ea69016b00ec2fb2f", "issue": 241, "reason": "The professional Pages artifact uploader v5.0.1 consolidation merged after both native PR and trusted-main workflows passed; site, résumé, live verifier and deploy boundaries remain unchanged."},
     {"task": "P083", "status": "release_ready", "expected_sha": "553a208c927b34128ccd46dfa840a982c57f685c", "issue": 243, "reason": "The central 14-domain Pages artifact uploader v5.0.1 consolidation preserves the complete workflow contract, educational-review boundary, all 14 production exports and active P009/P013 work."},
     {"task": "P084", "status": "release_ready", "expected_sha": "d72493442ed487ee6eca88b4abac11c4b5b781c6", "issue": 245, "reason": "The scoped Birdy Pages uploader and exact workflow contract merged; the P009 gallery and P013 scanner leases remain untouched."},
-    {"task": "P085", "status": "release_ready", "expected_sha": "0ab8b52af3486f54d9d96a65f0e4f16d4ab50ee5", "issue": 247, "reason": "The scoped owner inbox acceptance procedure is checkpointed; actual private receipt and reply remain owner work."}
+    {"task": "P085", "status": "release_ready", "expected_sha": "0ab8b52af3486f54d9d96a65f0e4f16d4ab50ee5", "issue": 247, "reason": "The scoped owner inbox acceptance procedure is checkpointed; actual private receipt and reply remain owner work."},
+    {"task": "P086", "status": "release_ready", "expected_sha": "73f51e266d3edd918a0e40ddc97b9aeb8a6aecc2", "issue": 249, "reason": "The scoped Pages uploader and exact contract merged after PR checks; consulting authority remains separate."}
   ]
 }
