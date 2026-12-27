@@ -570,3 +570,9 @@ The bounded public inquiry audit passed on December 24 (root 1,039 bytes, module
 [Native PR #38](https://github.com/jordanistan/spaceghostkilla/pull/38) merged at `8685a74331d92f3d68b20cd5c6f720353fdd61b9`. The official v5.0.1 uploader commit is pinned in the workflow and its exact fixture. Native PR Actions passed (51873018609, 51873018617, 51873018634). The 20 native tests and byte comparisons of the 21-file educational review and 22-file production stage passed. Central 240 tests, 37-page preview and 14 separate export validations passed locally. No production deployment, browser or live-byte verification is claimed in this checkpoint. Post-merge evidence and exact claim-release instructions are tracked in [issue #249](https://github.com/jordanistan/illnetwork/issues/249).
 
 No site content, research, downloads, DNS, scanner, P009/P013 claims or Field Manual/KubeScan release state changed. P027 private global gates and written per-engagement scope remain required.
+
+## P087 Starfield educational Pages uploader — December 26, 2026
+
+[Native PR #17](https://github.com/jordanistan/starfieldstudio/pull/17) merged at `965e1df488812943a3afbf6807110bbf797286a1`. The official v5.0.1 commit `184611a949513b20f61dfa428290541c8711cfdf` is pinned in the uploader and exact policy fixture. All 20 native tests, JavaScript syntax and two-page artifact check passed. All 13 staged files matched base byte-for-byte. The existing main-only deployment and post-deploy check are unchanged; see [issue #251](https://github.com/jordanistan/illnetwork/issues/251) for exact run evidence and claim handoff.
+
+Central checks: 240 tests, 37-page preview and 14 separate production exports validated locally. No production deployment, browser QA, site, artwork, dependency, DNS, scanner, research/download, P009/P013 or release-state changes. P011 owner review remains required before commercial release.
