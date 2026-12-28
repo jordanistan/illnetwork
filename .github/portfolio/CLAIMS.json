@@ -88,6 +88,7 @@
     {"task": "P084", "status": "release_ready", "expected_sha": "d72493442ed487ee6eca88b4abac11c4b5b781c6", "issue": 245, "reason": "The scoped Birdy Pages uploader and exact workflow contract merged; the P009 gallery and P013 scanner leases remain untouched."},
     {"task": "P085", "status": "release_ready", "expected_sha": "0ab8b52af3486f54d9d96a65f0e4f16d4ab50ee5", "issue": 247, "reason": "The scoped owner inbox acceptance procedure is checkpointed; actual private receipt and reply remain owner work."},
     {"task": "P086", "status": "release_ready", "expected_sha": "73f51e266d3edd918a0e40ddc97b9aeb8a6aecc2", "issue": 249, "reason": "The scoped Pages uploader and exact contract merged after PR checks; consulting authority remains separate."},
-    {"task": "P087", "status": "release_ready", "expected_sha": "eaf7b9568d7d72bcf34aca11344d783b4dc62129", "issue": 251, "reason": "The scoped Starfield Pages uploader and exact contract merged; release authority remains separate."}
+    {"task": "P087", "status": "release_ready", "expected_sha": "eaf7b9568d7d72bcf34aca11344d783b4dc62129", "issue": 251, "reason": "The scoped Starfield Pages uploader and exact contract merged; release authority remains separate."},
+    {"task": "P088", "status": "release_ready", "expected_sha": "6a246c8224868ff8d19af27d20b0ac8402271529", "issue": 253, "reason": "Starfield lockfile-only dependency patch integrated; commercial release and active leases remain separate."}
   ]
 }
