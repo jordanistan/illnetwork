@@ -89,6 +89,7 @@ These are tasks and goals, not earned revenue or promised outcomes. Work on one 
 | P085 | P0 | Document the Pawsfect owner-only inbox acceptance test ([#247](https://github.com/jordanistan/illnetwork/issues/247)) | Fresh public audit and repeatable private receipt/reply procedure; no delivery or launch claim | Operations/QA |
 | P086 | P1 | Keep SpaceGhostKilla Pages uploader and policy aligned ([#249](https://github.com/jordanistan/illnetwork/issues/249)) | Exact v5.0.1 pin and workflow fixture, identical review and production artifacts | Security/integration |
 | P087 | P1 | Align Starfield Pages uploader and workflow policy ([#251](https://github.com/jordanistan/illnetwork/issues/251)) | Exact immutable pin and complete fixture, 13 unchanged staged files, existing post-deploy integrity gate retained | Security/integration |
+| P088 | P1 | Review Starfield CSS build dependency patch ([#253](https://github.com/jordanistan/illnetwork/issues/253)) | Reviewed lockfile-only fix; unchanged review and application build bytes; no release change | Security/integration |
 
 Near-term success is a verified inquiry path and a first paid customer. Do not substitute page count or commits for sales. Do not auto-send outreach; Jordan must authorize recipient-directed actions explicitly.
 
