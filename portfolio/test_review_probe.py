@@ -1,6 +1,8 @@
 import importlib.util
 import json
 from pathlib import Path
+import subprocess
+import sys
 import tempfile
 import unittest
 from urllib.request import Request
@@ -38,7 +40,7 @@ EXCLUDED = [
 URL = "https://iamjordanrobison.com/domain-previews/review.html"
 TEST_CSP = (
     "default-src 'none'; script-src 'self'; style-src 'self'; "
-    "img-src 'self' https://raw.githubusercontent.com/jordanistan/iambirdy/main/iambirdy.jpg; "
+    "img-src 'self'; media-src 'self'; "
     "font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; "
     "base-uri 'none'; form-action 'none'"
 )
@@ -75,6 +77,28 @@ class ReviewProbeTests(unittest.TestCase):
         self.assertEqual(14, result["catalog_links"])
         self.assertEqual(0, result["capture_controls"])
         self.assertTrue(result["csp_meta"])
+
+    def test_generated_preview_catalog_passes_strict_boundary_checks(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "review"
+            subprocess.run(
+                [sys.executable, str(ROOT / "build.py"), "--mode", "preview",
+                 "--output", str(output)],
+                stdout=subprocess.DEVNULL, check=True,
+                timeout=30,
+            )
+            result = self.validate((output / "review.html").read_bytes())
+        self.assertEqual(14, result["catalog_links"])
+
+    def test_catalog_rejects_remote_image_and_media_sources(self):
+        for policy in (
+            b"img-src 'self' https://raw.githubusercontent.com/jordanistan/iambirdy/main/iambirdy.jpg; media-src 'self'",
+            b"img-src 'self'; media-src 'self' https://example.test",
+        ):
+            with self.subTest(policy=policy):
+                html = valid_html().replace(b"img-src 'self'; media-src 'self'", policy)
+                with self.assertRaisesRegex(PROBE.ProbeError, "approved policy"):
+                    self.validate(html)
 
     def test_missing_allowed_domain_is_rejected(self):
         with self.assertRaisesRegex(PROBE.ProbeError, "Missing allowed"):
