@@ -32,10 +32,8 @@ REQUIRED_CSP = {
     "default-src": {"'none'"},
     "script-src": {"'self'"},
     "style-src": {"'self'"},
-    "img-src": {
-        "'self'",
-        "https://raw.githubusercontent.com/jordanistan/iambirdy/main/iambirdy.jpg",
-    },
+    "img-src": {"'self'"},
+    "media-src": {"'self'"},
     "font-src": {"'self'"},
     "connect-src": {"'none'"},
     "frame-src": {"'none'"},
