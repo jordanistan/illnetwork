@@ -64,6 +64,35 @@ def valid_html(*, extra: str = "", omit: str | None = None) -> bytes:
 
 
 class ReviewProbeTests(unittest.TestCase):
+    def test_live_workflow_checks_both_fixed_urls_on_trusted_main(self):
+        workflow = (ROOT.parent / ".github/workflows/review-availability.yml").read_text()
+        _, live = workflow.split("\n  live:\n", 1)
+        self.assertEqual(live, """    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: test
+    name: Live catalog (${{ matrix.endpoint.name }})
+    strategy:
+      fail-fast: false
+      matrix:
+        endpoint:
+          - name: central
+            url: https://ill.network/review.html
+          - name: mirror
+            url: https://iamjordanrobison.com/domain-previews/review.html
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          ref: ${{ github.sha }}
+      - name: Verify public educational review catalog
+        env:
+          CATALOG_URL: ${{ matrix.endpoint.url }}
+        run: python3 portfolio/review_probe.py --url "$CATALOG_URL"
+""")
+
     def validate(self, html: bytes) -> dict:
         return PROBE.validate_catalog(
             html,

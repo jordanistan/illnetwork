@@ -33,8 +33,17 @@ jobs:
       - name: Offline boundary tests
         run: python3 -m unittest portfolio.test_review_probe -v
   live:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     needs: test
+    name: Live catalog (${{ matrix.endpoint.name }})
+    strategy:
+      fail-fast: false
+      matrix:
+        endpoint:
+          - name: central
+            url: https://ill.network/review.html
+          - name: mirror
+            url: https://iamjordanrobison.com/domain-previews/review.html
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -43,7 +52,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+          ref: ${{ github.sha }}
       - name: Verify public educational review catalog
-        run: >-
-          python3 portfolio/review_probe.py
-          --url https://iamjordanrobison.com/domain-previews/review.html
+        env:
+          CATALOG_URL: ${{ matrix.endpoint.url }}
+        run: python3 portfolio/review_probe.py --url "$CATALOG_URL"
