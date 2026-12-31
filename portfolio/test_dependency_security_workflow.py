@@ -8,7 +8,7 @@ import unittest
 
 CHECKOUT_SHA = "3d3c42e5aac5ba805825da76410c181273ba90b1"
 DEPENDENCY_REVIEW_SHA = "bbc44d14a204704ccc493733616cd1e93a0321ec"
-SETUP_PYTHON_SHA = "ece7cb06caefa5fff74198d8649806c4678c61a1"
+SETUP_PYTHON_SHA = "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0"
 PIP_AUDIT_SHA = "1220774d901786e6f652ae159f7b6bc8fea6d266"
 TRIVY_SHA = "ed142fd0673e97e23eac54620cfb913e5ce36c25"
 ROOT = Path(__file__).resolve().parents[1]
@@ -71,7 +71,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
