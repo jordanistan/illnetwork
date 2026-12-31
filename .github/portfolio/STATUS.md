@@ -588,3 +588,9 @@ Independent read-only check: on December 27 the professional site's strict verif
 The existing strict probe rejected a fresh generated catalog because it expected an obsolete remote image source and no explicit media directive. It now requires the reviewed exact same-origin-only image/media policy, and an integration test verifies the real generated catalog without network access. External image/media sources and all existing unsafe content remain rejected. No generator, site, DNS, scanner, downloads or release changes.
 
 The mirror and central custom-domain catalog requests returned HTTP 404 from this environment; no verified public access is claimed. P001 remains owner-blocked: inspect Pages deployment/source, custom-domain and HTTPS settings and relevant Cloudflare routing/rewrites, then rerun the strict public catalog check. Do not change DNS without a reviewed cutover. See [issue #256](https://github.com/jordanistan/illnetwork/issues/256).
+
+## P090 trusted dual catalog verification — December 29, 2026
+
+The Public review catalog verification workflow now checks the central catalog and professional mirror as separate jobs on manual dispatch from main, after offline tests. A failed endpoint does not cancel its peer. The live jobs are read-only, use the exact run SHA, and keep the existing strict validator; PR and push events still run offline only. No site, scanner, DNS, production, or launch change.
+
+P001 remains owner-blocked. Review GitHub Pages publishing source and HTTPS settings and Cloudflare routing for the two public URLs. Then run **Public review catalog verification** on **main** and require the **central** and **mirror** jobs to pass. A deployed build or green offline test is not live endpoint evidence. See [issue #258](https://github.com/jordanistan/illnetwork/issues/258).

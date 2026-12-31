@@ -90,6 +90,7 @@
     {"task": "P086", "status": "release_ready", "expected_sha": "73f51e266d3edd918a0e40ddc97b9aeb8a6aecc2", "issue": 249, "reason": "The scoped Pages uploader and exact contract merged after PR checks; consulting authority remains separate."},
     {"task": "P087", "status": "release_ready", "expected_sha": "eaf7b9568d7d72bcf34aca11344d783b4dc62129", "issue": 251, "reason": "The scoped Starfield Pages uploader and exact contract merged; release authority remains separate."},
     {"task": "P088", "status": "release_ready", "expected_sha": "6a246c8224868ff8d19af27d20b0ac8402271529", "issue": 253, "reason": "Starfield lockfile-only dependency patch integrated; commercial release and active leases remain separate."},
-    {"task": "P089", "status": "release_ready", "expected_sha": "5edf8ddc71ae1d89acdc5c28823da87c52c89d17", "issue": 256, "reason": "Repository-side catalog policy alignment and artifact regression; public hosting remains separately blocked under P001."}
+    {"task": "P089", "status": "release_ready", "expected_sha": "5edf8ddc71ae1d89acdc5c28823da87c52c89d17", "issue": 256, "reason": "Repository-side catalog policy alignment and artifact regression; public hosting remains separately blocked under P001."},
+    {"task": "P090", "status": "release_ready", "expected_sha": "cb3d324ab7e650a70142d07ab440fe20b10e7777", "issue": 258, "reason": "Repository-side dual catalog verification workflow; public hosting and manual acceptance remain P001 owner work."}
   ]
 }

@@ -91,6 +91,7 @@ These are tasks and goals, not earned revenue or promised outcomes. Work on one 
 | P087 | P1 | Align Starfield Pages uploader and workflow policy ([#251](https://github.com/jordanistan/illnetwork/issues/251)) | Exact immutable pin and complete fixture, 13 unchanged staged files, existing post-deploy integrity gate retained | Security/integration |
 | P088 | P1 | Review Starfield CSS build dependency patch ([#253](https://github.com/jordanistan/illnetwork/issues/253)) | Reviewed lockfile-only fix; unchanged review and application build bytes; no release change | Security/integration |
 | P089 | P0 | Align the strict review probe with the generated catalog ([#256](https://github.com/jordanistan/illnetwork/issues/256)) | Actual generated 14-domain catalog passes offline; remote image/media policies rejected; P001 hosting stays separate | Integration/QA |
+| P090 | P0 | Check both catalog URLs independently on trusted main ([#258](https://github.com/jordanistan/illnetwork/issues/258)) | Manual-only live checks, fixed endpoints, no masking of failures, offline PR/push tests | Integration/QA |
 
 Near-term success is a verified inquiry path and a first paid customer. Do not substitute page count or commits for sales. Do not auto-send outreach; Jordan must authorize recipient-directed actions explicitly.
 
