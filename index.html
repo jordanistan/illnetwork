@@ -1,62 +1,107 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ill.network // local security console</title>
-  <meta name="description" content="A local-first security and health audit for Linux systems.">
-  <link rel="stylesheet" href="assets/css/modern.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="ILL Network — engineer-led application security for small software teams.">
+<meta name="theme-color" content="#171714">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ILL.NETWORK — Managed Application Security</title>
+<link rel="stylesheet" href="illnetwork-brand/site.css">
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <div class="header-kicker">★ ✦ &nbsp; W E L C O M E &nbsp; T O &nbsp; T H E &nbsp; N E T W O R K &nbsp; ✦ ★</div>
-      <a class="header--logo" href="#about"><p>ILLNETWORK</p></a>
-      <p class="header-tagline">&gt; local security scanner · linux systems_</p>
-      <div class="header-note">★ best viewed with a terminal window open @ 800×600 ★</div>
-    </header>
-
-    <div class="marquee" aria-label="site announcement"><span>✦ thanks for visiting!! ✦ this scanner is local-first ✦ keep your reports close ✦ no account required ✦ powered by curiosity and coffee &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ thanks for visiting!! ✦ this scanner is local-first ✦ keep your reports close ✦ no account required ✦ powered by curiosity and coffee &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
-
-    <nav class="nav" aria-label="Main navigation"><ul>
-      <li><a href="#about">[ about ]</a></li><li><a href="#scanner">[ scanner ]</a></li><li><a href="#reports">[ reports ]</a></li><li><a href="#status">[ status ]</a></li>
-    </ul></nav>
-
-    <main>
-      <section id="about" class="section">
-        <div class="window-bar"><span>▣ about_illnetwork.txt</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><div class="hero-grid"><div class="avatar" aria-hidden="true">i<br>//<br><small>NET</small></div><div><span class="eyebrow">WELCOME, OPERATOR</span><h1>Know what is running<span class="cursor"></span></h1><p class="lead">A local-first security and health audit for your Linux systems.</p><p>ill.network takes a useful snapshot, surfaces the signal, and helps you make the next move. No account. No dashboard maze. No cloud required for the first pass.</p></div></div><div class="caution"><span>⚠ UNDER ACTIVE CONSTRUCTION ⚠</span></div></div>
-      </section>
-
-      <section id="scanner" class="section">
-        <div class="window-bar"><span>▣ C:\projects\</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><div class="section-title"><h2>▸ tools for curious operators</h2><span class="eyebrow">[ 3 modules loaded ]</span></div><div class="cards"><article class="card"><h3>scanner.exe</h3><span class="badge blue">READY / LOCAL</span><p>Inspect system health, packages, services, network posture, and suspicious changes from one local run.</p><a class="retro-button" href="#install">Launch setup ↗</a></article><article class="card"><h3>reports.log</h3><span class="badge">ARCHIVE / PRIVATE</span><p>Readable reports that preserve the useful detail without turning your machine into a telemetry source.</p><a class="retro-button" href="#reports">Open reports ↗</a></article><article class="card"><h3>agent_link.bat</h3><span class="badge yellow">OPTIONAL / REMOTE</span><p>When you need it, a remote agent can send a signed result back to your local console.</p><a class="retro-button" href="#status">See capabilities ↗</a></article></div></div>
-      </section>
-
-      <section id="install" class="section">
-        <div class="window-bar"><span>▣ C:\scanner\start_here.bat</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><h2>▸ boot the scanner</h2><p>Open a terminal, add your credentials, and run the pipe-safe bootstrap:</p><div class="terminal-panel command"><span class="prompt">operator@illnetwork:~$ </span><code>export OPENAI_API_KEY="sk-..."
-export ADMIN_PASSWORD="use-a-strong-password-at-least-12-characters"
-curl -fsSL https://raw.githubusercontent.com/jordanistan/illnetwork/main/setup.sh | bash
-cd illnetwork &amp;&amp; docker compose -f compose.yaml up --build -d</code></div><p style="margin-top:16px">Open <code>http://localhost:5001</code>, sign in as <code>admin</code>, and choose <strong>Run new scan</strong>. Reports are saved locally even when AI analysis is unavailable.</p><div class="links"><a class="retro-button" href="/">Return to console ↗</a><a class="retro-button" href="#reports">Read reports ↗</a></div></div>
-      </section>
-
-      <section id="reports" class="section">
-        <div class="window-bar"><span>▣ C:\reports\README.txt</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><h2>▸ Reports you can return to</h2><div class="cards"><article class="card"><h3>scan_history.log</h3><span class="badge">LOCAL</span><p>Each run becomes a readable record of findings, system context, and practical recommendations.</p><a class="retro-button" href="/reports">Open archive ↗</a></article><article class="card"><h3>remediation.sh</h3><span class="badge yellow">REVIEW FIRST</span><p>Generate an informed next step from a report, then inspect every command before running it.</p><a class="retro-button" href="#scanner">Run a scan ↗</a></article></div></div>
-      </section>
-
-      <section id="links" class="section">
-        <div class="window-bar"><span>▣ useful_links.url</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><h2>▸ find your way around</h2><div class="link-grid"><a class="link-tile" href="https://github.com/jordanistan/illnetwork" target="_blank" rel="noopener"><strong>&gt;_</strong><span>source code</span></a><a class="link-tile" href="#install"><strong>⌁</strong><span>install locally</span></a><a class="link-tile" href="#status"><strong>?</strong><span>capabilities</span></a></div></div>
-      </section>
-
-      <section id="status" class="section">
-        <div class="window-bar"><span>▣ system_status.exe</span><span class="window-controls"><i>_</i><i>▢</i><i>×</i></span></div>
-        <div class="section-body"><h2>▸ Current capabilities</h2><ul class="status-list"><li><strong>MODE</strong>Local-first by default</li><li><strong>INPUT</strong>Linux system checks</li><li><strong>OUTPUT</strong>Readable scan reports</li><li><strong>ACCESS</strong>Private local console</li></ul></div>
-      </section>
-    </main>
-
-    <footer><span>ill.network // v1.0</span><span style="float:right">powered by curiosity + coffee ☕</span><div class="footer-badges"><span>NO CLOUD REQUIRED</span><span>LOCAL-FIRST</span><span>NO IE ALLOWED</span></div></footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="wordmark" href="#top" aria-label="ILL Network home"><span class="brand-symbol" aria-hidden="true"><b></b><b></b><b></b></span>ILL<span class="dot">.</span>NETWORK</a>
+    <nav aria-label="Main navigation"><a href="#appsec">The service</a><a href="#sample">Sample report</a><a href="#pricing">Pilot pricing</a></nav>
+    <a class="btn nav-btn" href="#contact">Discuss your pilot <span aria-hidden="true">↗</span></a>
   </div>
+</header>
+<div class="review-strip">DESIGN REVIEW &nbsp; / &nbsp; Pilot in development • no live inquiries or checkout</div>
+<main id="main" tabindex="-1">
+<section id="top" class="hero">
+ <div class="wrap">
+  <div class="hero-meta"><span>INDEPENDENT SECURITY ENGINEERING</span><span>OPEN SOURCE / HUMAN REVIEW</span></div>
+  <div class="hero-grid">
+   <div class="hero-copy">
+    <p class="eyebrow"><span class="live-dot"></span> ILL APPSEC / MANAGED RELEASE SECURITY</p>
+    <h1>SHIP CODE.<br><em>NOT&nbsp;RISK.</em></h1>
+    <p class="lede">A dedicated security workflow for software teams without a dedicated AppSec team. Find actionable release risks, prioritize fixes, and make the next decision with an engineer.</p>
+    <div class="actions"><a class="btn" href="#pricing">Explore the pilot <span aria-hidden="true">↗</span></a><a class="btn outline" href="#sample">See sample report <span aria-hidden="true">↓</span></a></div>
+    <p class="quiet">One repository. One scoped workflow. Clear evidence and human oversight.</p>
+   </div>
+   <div class="visual">
+    <div class="groove" aria-hidden="true"></div>
+    <div class="visual-caption"><span>ILL.NETWORK / FIELD REPORT</span><span>01</span></div>
+    <article class="report" aria-label="Fictional sample release-risk report">
+      <div class="report-head"><span><b class="tiny-mark">///</b> RELEASE REVIEW</span><span>SYNTHETIC DEMO</span></div>
+      <div class="report-body">
+       <p class="mono">WORKFLOW / SAMPLE-APP</p>
+       <h2>Know what<br>needs attention.</h2>
+       <div class="report-badges"><span class="hold">● HOLD — ILLUSTRATIVE</span><span>NOT A LIVE SCAN</span></div>
+       <div class="metrics"><div><small>Finding instances</small><strong>09</strong></div><div><small>High + critical</small><strong class="red">05</strong></div></div>
+       <div class="distribution" role="img" aria-label="One critical, four high, two medium, one low and one unknown finding"><span class="critical"></span><span class="high"></span><span class="medium"></span><span class="low"></span><span class="unknown"></span></div>
+       <div class="severity"><span>1 Critical</span><span>4 High</span><span>2 Medium</span><span>1 Low</span><span>1 Unknown</span></div>
+       <div class="finding"><span class="tag critical-tag">CRITICAL</span><span>Validate dependency findings</span><b>↗</b></div>
+       <div class="finding"><span class="tag">HIGH</span><span>Review configuration with owner</span><b>↗</b></div>
+       <div class="finding"><span class="tag unknown-tag">UNKNOWN</span><span>Resolve evidence gaps</span><b>↗</b></div>
+      </div>
+      <a class="report-link" href="#sample">OPEN SAMPLE REPORT <span aria-hidden="true">↗</span></a>
+    </article>
+    <div class="visual-foot"><span>ENGINEER REVIEW REQUIRED</span><span>NO CUSTOMER DATA</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="signal-bar" aria-label="Service capabilities"><div class="wrap"><span>DEPENDENCIES</span><span aria-hidden="true">✳</span><span>CONTAINER IMAGES</span><span aria-hidden="true">✳</span><span>CONFIGURATION</span><span aria-hidden="true">✳</span><span>RELEASE RISK</span></div></div>
+<section class="section paper" id="appsec">
+ <div class="wrap" id="about">
+ <div class="section-intro"><p class="eyebrow">THE SERVICE</p><h2>Security that fits<br>your release cycle.</h2><p>For small SaaS companies and development agencies shipping through GitHub and containers. We turn scanner output into a review process your engineers can actually use.</p></div>
+ <div class="cards">
+  <article class="card"><div class="service-icon icon-a" aria-hidden="true"><span></span><span></span><span></span></div><h3>Baseline your risk.</h3><p>Establish an authorized repository and container review, then organize findings by severity and actionable priority.</p></article>
+  <article class="card"><div class="service-icon icon-b" aria-hidden="true"><span></span><span></span><span></span></div><h3>Build your release policy.</h3><p>Propose a CI/CD review check and an agreed risk threshold. Your team keeps control of changes and release decisions.</p></article>
+  <article class="card"><div class="service-icon icon-c" aria-hidden="true"><span></span><span></span><span></span></div><h3>Keep the backlog moving.</h3><p>Weekly finding review, deduplicated remediation backlog and a monthly engineer-reviewed summary.</p></article>
+ </div>
+ <p class="note"><strong>Built on open-source tooling.</strong> The planned pipeline uses Trivy for vulnerabilities, configuration, secrets indicators and SBOM evidence. The independent service is not affiliated with or endorsed by Trivy or its maintainers.</p>
+ </div>
+</section>
+<section class="section ink" id="sample">
+ <div class="wrap">
+  <div class="section-intro"><p class="eyebrow">SAMPLE DELIVERABLE</p><h2>From findings<br>to decisions.</h2><p>See the actual offline prototype’s fictional report structure. It demonstrates the format, not real-world scanner performance or a customer outcome.</p></div>
+  <div class="sample-layout">
+   <article class="sample-table" id="reports"><h3>Release risk summary <span>SYNTHETIC</span></h3><div class="table-scroll"><table><thead><tr><th>Finding type</th><th>Critical</th><th>High</th><th>Medium</th><th>Low</th><th>Unknown</th><th>Total</th></tr></thead><tbody><tr><th>Vulnerabilities</th><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td>6</td></tr><tr><th>Misconfigurations</th><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2</td></tr><tr><th>Secret indicators</th><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr class="total"><th>Total</th><td>1</td><td>4</td><td>2</td><td>1</td><td>1</td><td>9</td></tr></tbody></table></div><p>Illustrative decision: HOLD under a hypothetical high/critical threshold. No CI/CD gate executed.</p></article>
+   <article class="sample-actions"><h3>Human review priorities</h3><ol><li>Validate dependency applicability and fixes.</li><li>Review configuration with the build owner.</li><li>Investigate secret indicators in a restricted channel.</li><li>Resolve unknowns and coverage before release.</li></ol><p>These are fictional finding instances, not unique CVEs, measured risk or compliance evidence.</p><a class="text-link" href="#pricing">See what's included in a pilot ↗</a></article>
+  </div>
+ </div>
+</section>
+<section id="pricing" class="section paper">
+ <div class="wrap price-grid">
+  <div><p class="eyebrow" id="scanner">ONE FOCUSED OFFER</p><h2>Start with a<br>single repo.</h2><p class="section-sub">Proposed founding pilot for a GitHub and container-based application. Final price, scope, availability and authorization are agreed before any work.</p><div class="checklist"><p>✓ Baseline report and risk policy proposal</p><p>✓ Advisory-only CI check configuration plan</p><p>✓ Weekly finding review and remediation backlog</p><p>✓ Monthly summary and one review call</p></div><p class="note">No production access, penetration testing, automatic remediation, incident response, certification or guaranteed security.</p></div>
+  <article class="price-card"><p class="eyebrow">ILL APPSEC / FOUNDING PILOT</p><div class="price"><strong>$499</strong><span>one-time setup</span></div><div class="price"><strong>$999</strong><span>per month</span></div><p>Proposed pricing • one repository and one build workflow or container image.</p><a class="btn" href="#contact">Review pilot next steps <span aria-hidden="true">↗</span></a></article>
+ </div>
+</section>
+<section id="process" class="section ink process">
+ <div class="wrap"><p class="eyebrow" id="install">HOW IT WOULD WORK</p><h2>A simple path<br>to a safer release process.</h2><div class="steps"><article><b>01</b><h3>Scope</h3><p>Discovery and written permission for one agreed asset.</p></article><article><b>02</b><h3>Baseline</h3><p>Review evidence in an authorized environment.</p></article><article><b>03</b><h3>Prioritize</h3><p>Propose a practical remediation plan and release policy.</p></article><article><b>04</b><h3>Repeat</h3><p>Review findings weekly and meet monthly.</p></article></div></div>
+</section>
+<section id="faq" class="section paper">
+ <div class="wrap faq"><div><p class="eyebrow" id="status">WHAT TO EXPECT</p><h2>Good questions.</h2></div><div>
+ <details><summary>Do you need access to our production environment?</summary><p>No. The proposed initial pilot is restricted to authorized repository/build evidence. Access, tool versions and evidence handling must be agreed in writing before scanning.</p></details>
+ <details><summary>Is this a replacement for a security team?</summary><p>No. ILL AppSec is a narrowly scoped release-review service, not a SOC, incident-response team, security guarantee or compliance assessment.</p></details>
+ <details><summary>Why pay for a free open-source tool?</summary><p>The proposed fee covers integration, review, prioritization, reporting and ongoing engineering attention. You retain control of your repositories, workflow and open-source tools.</p></details>
+ <details><summary>Can we purchase the service today?</summary><p>The pilot is in development and is not yet available for checkout. Final scope, readiness, quote and authorization must be confirmed first.</p></details>
+ </div></div>
+</section>
+<section id="contact" class="contact">
+ <div class="wrap contact-grid"><div><p class="eyebrow">ILL NETWORK / APPSEC</p><h2>LET'S TALK<br>ABOUT YOUR<br>RELEASE.</h2></div><div><p>Tell us about your engineering team, repository and current security review process. Start with a focused pilot discussion, not a long-term commitment.</p>
+ <!-- CONTACT_START -->
+ <a class="btn contact-btn" href="#pricing">Review proposed scope <span aria-hidden="true">↗</span></a>
+ <p class="contact-note">This design review has no live inquiry or checkout. Contact will be enabled on the verified commercial website.</p>
+ <!-- CONTACT_END -->
+ </div></div>
+</section>
+</main>
+<footer class="footer" id="privacy"><div class="wrap footer-grid"><a class="wordmark" href="#top">ILL<span class="dot">.</span>NETWORK</a><p>Independent application security service concept. No accounts, trackers, uploads or forms on this page. Keep credentials and private findings out of initial inquiries.</p><a href="#top" class="text-link">Back to top ↑</a></div></footer>
 </body>
 </html>
